@@ -1,2 +1,10 @@
 # erpprosoft_setups
-MAC or Windows software setups for download
+
+MAC and Windows software setups for public download.
+
+## Available Setups
+
+- [Shopiling](./Shopiling/)
+- [Pathocare](./Pathocare/)
+- [easySETU](./easySETU/)
+

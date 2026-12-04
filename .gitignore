@@ -1,8 +1,83 @@
-# OS generated files
+# Strict allowlist: ignore EVERYTHING by default so checksums/SHA files,
+# secrets, keys, certificates, debug symbols, databases, and OS files
+# can never be accidentally staged or pushed publicly.
+*
+
+# Allow repository root metadata
+!/.gitignore
+!/README.md
+
+# Allow product setup folders
+!/Shopiling/
+!/Pathocare/
+!/easySETU/
+
+# Allow only public installer archives & empty-folder placeholders inside product folders
+!/Shopiling/*.app.zip
+!/Shopiling/*.zip
+!/Shopiling/*.exe
+!/Shopiling/*.msi
+!/Shopiling/.gitkeep
+
+!/Pathocare/*.app.zip
+!/Pathocare/*.zip
+!/Pathocare/*.exe
+!/Pathocare/*.msi
+!/Pathocare/.gitkeep
+
+!/easySETU/*.app.zip
+!/easySETU/*.zip
+!/easySETU/*.exe
+!/easySETU/*.msi
+!/easySETU/.gitkeep
+
+# Explicitly block sensitive, SHA/checksum, debug, and OS files (overrides allowlist above)
+*.sha
+*.sha1
+*.sha256
+*.sha512
+*.md5
+*SHA256*
+*SHA512*
+*SHASUM*
+*sha256*
+*sha512*
+*shasum*
+*CHECKSUM*
+*checksum*
+*.pdb
+*.dSYM
+*.env
+.env*
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+*.jks
+*.keystore
+*.lic
+*.license
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*secret*
+*Secret*
+*SECRET*
+*credential*
+*Credential*
+*CREDENTIAL*
+*token*
+*Token*
+*TOKEN*
+*password*
+*Password*
+*PASSWORD*
+*private*
+*Private*
+*PRIVATE*
 .DS_Store
-.AppleDouble
-.LSOverride
-._*
 Thumbs.db
-ehthumbs.db
 Desktop.ini

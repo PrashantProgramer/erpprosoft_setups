@@ -13,18 +13,21 @@
 !/easySETU/
 
 # Allow only public installer archives & empty-folder placeholders inside product folders
+!/Shopiling/README.md
 !/Shopiling/*.app.zip
 !/Shopiling/*.zip
 !/Shopiling/*.exe
 !/Shopiling/*.msi
 !/Shopiling/.gitkeep
 
+!/Pathocare/README.md
 !/Pathocare/*.app.zip
 !/Pathocare/*.zip
 !/Pathocare/*.exe
 !/Pathocare/*.msi
 !/Pathocare/.gitkeep
 
+!/easySETU/README.md
 !/easySETU/*.app.zip
 !/easySETU/*.zip
 !/easySETU/*.exe

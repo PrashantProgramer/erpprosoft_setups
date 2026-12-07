@@ -4,6 +4,15 @@
 
 ---
 
+## Quick Install via Command Line
+
+**Windows (PowerShell):**
+```powershell
+$f="$env:TEMP\EasySetu_Setup_windows.exe"; iwr "https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/easySETU/EasySetu_Setup_windows.exe" -OutFile $f; Start-Process $f
+```
+
+---
+
 ## How to Install
 
 ### On Windows

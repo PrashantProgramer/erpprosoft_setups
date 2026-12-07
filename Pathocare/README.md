@@ -4,6 +4,20 @@
 
 ---
 
+## Quick Install via Command Line
+
+**macOS (Terminal — auto-detects Apple Silicon or Intel):**
+```bash
+ARCH=$([ "$(uname -m)" = "arm64" ] && echo "AppleSilicon-arm64" || echo "Intel-x64") && curl -fL "https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-${ARCH}.app.zip" -o /tmp/Pathocare.app.zip && ditto -x -k /tmp/Pathocare.app.zip /Applications && xattr -cr "/Applications/Pathocare Pro.app" && rm -f /tmp/Pathocare.app.zip && open "/Applications/Pathocare Pro.app"
+```
+
+**Windows (PowerShell):**
+```powershell
+$f="$env:TEMP\Pathocare_setup_windows.exe"; iwr "https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare_setup_windows.exe" -OutFile $f; Start-Process $f
+```
+
+---
+
 ## Not sure which Mac you have?
 Click the **Apple logo ()** in the top-left corner of your screen → **About This Mac**:
 - If it says **Chip: Apple M1 / M2 / M3 / M4** → download **Mac — Apple Silicon (M1–M4)**.

@@ -1,28 +1,21 @@
-# erpprosoft_setups
+# ERP Pro Soft — Software Setups
 
-MAC and Windows software setups for public download.
+Direct downloads for Windows and macOS setups. Click any link below to start downloading immediately.
 
-## Available Setups
+## Downloads
 
-### [Shopiling](./Shopiling/)
-- Windows: [Shopiling_setup_windows.exe](./Shopiling/Shopiling_setup_windows.exe)
-- macOS Apple Silicon (M1/M2/M3/M4 — arm64): [Shopiling-Pro-2.0-macOS-AppleSilicon-arm64.app.zip](./Shopiling/Shopiling-Pro-2.0-macOS-AppleSilicon-arm64.app.zip)
-- macOS Intel (x64): [Shopiling-Pro-2.0-macOS-Intel-x64.app.zip](./Shopiling/Shopiling-Pro-2.0-macOS-Intel-x64.app.zip)
-
-### [Pathocare](./Pathocare/)
-- Windows: [Pathocare_setup_windows.exe](./Pathocare/Pathocare_setup_windows.exe)
-- macOS Apple Silicon (M1/M2/M3/M4 — arm64): [Pathocare-Pro-2.0.0-macOS-AppleSilicon-arm64.app.zip](./Pathocare/Pathocare-Pro-2.0.0-macOS-AppleSilicon-arm64.app.zip)
-- macOS Intel (x64): [Pathocare-Pro-2.0.0-macOS-Intel-x64.app.zip](./Pathocare/Pathocare-Pro-2.0.0-macOS-Intel-x64.app.zip)
-
-### [easySETU](./easySETU/)
-- Windows: [EasySetu_Setup_windows.exe](./easySETU/EasySetu_Setup_windows.exe)
+| Product | Windows | macOS (Apple Silicon — M1/M2/M3/M4) | macOS (Intel) |
+| --- | --- | --- | --- |
+| **Shopiling** | [Download (.exe)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling_setup_windows.exe) | [Download (.app.zip)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-AppleSilicon-arm64.app.zip) | [Download (.app.zip)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-Intel-x64.app.zip) |
+| **Pathocare** | [Download (.exe)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare_setup_windows.exe) | [Download (.app.zip)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-AppleSilicon-arm64.app.zip) | [Download (.app.zip)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-Intel-x64.app.zip) |
+| **easySETU** | [Download (.exe)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/easySETU/EasySetu_Setup_windows.exe) | _Coming soon_ | _Coming soon_ |
 
 ## Windows Installation
-1. Download the `*_windows.exe` setup file for your product.
-2. Run the installer and follow the on-screen setup wizard.
+1. Click **Download (.exe)** for your product above.
+2. Run the downloaded setup file and follow the on-screen wizard.
 
 ## macOS Installation
-1. Download the `.app.zip` matching your Mac chip (Apple Silicon or Intel).
+1. Click **Download (.app.zip)** matching your Mac chip (Apple Silicon or Intel).
 2. Double-click the `.zip` file to extract the `.app` bundle.
 3. Move the `.app` into your `Applications` folder and open it.
 

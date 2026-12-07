@@ -5,13 +5,13 @@ Choose your computer type below and click the button to start downloading right 
 ---
 
 ### Windows PC
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-Shopiling_EXE-0078D6?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling_setup_windows.exe)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-Shopiling_EXE-4ADE80?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling_setup_windows.exe)
 
 ### Mac — Apple Silicon (M1 / M2 / M3 / M4)
-[![Download for Mac Apple Silicon](https://img.shields.io/badge/Download_for_Mac_M1--M4-Shopiling_APP_ZIP-111111?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-AppleSilicon-arm64.app.zip)
+[![Download for Mac Apple Silicon](https://img.shields.io/badge/Download_for_Mac_M1--M4-Shopiling_APP_ZIP-4ADE80?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-AppleSilicon-arm64.app.zip)
 
 ### Mac — Intel
-[![Download for Mac Intel](https://img.shields.io/badge/Download_for_Mac_Intel-Shopiling_APP_ZIP-555555?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-Intel-x64.app.zip)
+[![Download for Mac Intel](https://img.shields.io/badge/Download_for_Mac_Intel-Shopiling_APP_ZIP-4ADE80?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-Intel-x64.app.zip)
 
 ---
 

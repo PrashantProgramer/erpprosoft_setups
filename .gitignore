@@ -6,6 +6,8 @@
 # Allow repository root metadata
 !/.gitignore
 !/README.md
+!/assets/
+!/assets/*.svg
 
 # Allow product setup folders
 !/Shopiling/

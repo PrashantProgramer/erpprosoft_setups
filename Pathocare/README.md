@@ -5,13 +5,13 @@ Choose your computer type below and click the button to start downloading right 
 ---
 
 ### Windows PC
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-Pathocare_EXE-4ADE80?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare_setup_windows.exe)
+<a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare_setup_windows.exe"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="180" alt="Download Pathocare for Windows"></a>
 
 ### Mac — Apple Silicon (M1 / M2 / M3 / M4)
-[![Download for Mac Apple Silicon](https://img.shields.io/badge/Download_for_Mac_M1--M4-Pathocare_APP_ZIP-4ADE80?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-AppleSilicon-arm64.app.zip)
+<a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-AppleSilicon-arm64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="180" alt="Download Pathocare for Mac Apple Silicon"></a>
 
 ### Mac — Intel
-[![Download for Mac Intel](https://img.shields.io/badge/Download_for_Mac_Intel-Pathocare_APP_ZIP-4ADE80?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-Intel-x64.app.zip)
+<a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-Intel-x64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="180" alt="Download Pathocare for Mac Intel"></a>
 
 ---
 

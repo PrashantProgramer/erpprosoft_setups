@@ -5,7 +5,7 @@ Click the button below to start downloading right away.
 ---
 
 ### Windows PC
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-EasySetu_EXE-4ADE80?style=for-the-badge)](https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/easySETU/EasySetu_Setup_windows.exe)
+<a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/easySETU/EasySetu_Setup_windows.exe"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="180" alt="Download easySETU for Windows"></a>
 
 ### Mac
 _Coming soon_

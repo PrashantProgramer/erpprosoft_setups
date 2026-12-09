@@ -1,6 +1,6 @@
 | Windows PC | Mac — Apple Silicon (M1–M4) | Mac — Intel |
 | :---: | :---: | :---: |
-| <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling_setup_windows.exe"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Windows"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-AppleSilicon-arm64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Mac Apple Silicon"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-Intel-x64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Mac Intel"></a> |
+| <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling_setup_windows.exe"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Windows"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-macOS-AppleSilicon-arm64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Mac Apple Silicon"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-macOS-Intel-x64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Mac Intel"></a> |
 
 ---
 
@@ -8,7 +8,7 @@
 
 **macOS (Terminal — auto-detects Apple Silicon or Intel):**
 ```bash
-ARCH=$([ "$(uname -m)" = "arm64" ] && echo "AppleSilicon-arm64" || echo "Intel-x64") && curl -fL "https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-Pro-2.0-macOS-${ARCH}.app.zip" -o /tmp/Shopiling.app.zip && ditto -x -k /tmp/Shopiling.app.zip /Applications && xattr -cr /Applications/Shopiling.app && rm -f /tmp/Shopiling.app.zip && open /Applications/Shopiling.app
+ARCH=$([ "$(uname -m)" = "arm64" ] && echo "AppleSilicon-arm64" || echo "Intel-x64") && curl -fL "https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-macOS-${ARCH}.app.zip" -o /tmp/Shopiling.app.zip && ditto -x -k /tmp/Shopiling.app.zip /Applications && xattr -cr /Applications/Shopiling.app && rm -f /tmp/Shopiling.app.zip && open /Applications/Shopiling.app
 ```
 
 **Windows (PowerShell):**

@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/shopiling-icon.png" width="72" height="72" alt="Shopiling">
+</p>
+<h1 align="center">Shopiling</h1>
+
 | Windows PC | Mac — Apple Silicon (M1–M4) | Mac — Intel |
 | :---: | :---: | :---: |
 | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling_setup_windows.exe"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Windows"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-macOS-AppleSilicon-arm64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Mac Apple Silicon"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Shopiling/Shopiling-macOS-Intel-x64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Shopiling for Mac Intel"></a> |

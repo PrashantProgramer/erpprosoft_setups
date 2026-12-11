@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/pathocare-icon.png" width="72" height="72" alt="Pathocare">
+</p>
+<h1 align="center">Pathocare</h1>
+
 | Windows PC | Mac — Apple Silicon (M1–M4) | Mac — Intel |
 | :---: | :---: | :---: |
 | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare_setup_windows.exe"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Pathocare for Windows"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-AppleSilicon-arm64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Pathocare for Mac Apple Silicon"></a> | <a href="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/Pathocare/Pathocare-Pro-2.0.0-macOS-Intel-x64.app.zip"><img src="https://raw.githubusercontent.com/PrashantProgramer/erpprosoft_setups/main/assets/download-button.svg" width="160" alt="Download Pathocare for Mac Intel"></a> |

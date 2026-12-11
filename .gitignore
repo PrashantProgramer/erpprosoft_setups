@@ -8,6 +8,7 @@
 !/README.md
 !/assets/
 !/assets/*.svg
+!/assets/*.png
 
 # Allow product setup folders
 !/Shopiling/
